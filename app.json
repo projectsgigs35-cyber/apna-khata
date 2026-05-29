@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "name": "Ana Khata",
+    "slug": "apna-khata",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "newArchEnabled": false,
+    "icon": "./assets/icon.png",
+    "android": {
+      "package": "com.saadgigssorganization.apnakhata",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0A0F1E"
+      }
+    },
+    "ios": {
+      "bundleIdentifier": "com.saadgigssorganization.apnakhata"
+    }
+  }
+}
